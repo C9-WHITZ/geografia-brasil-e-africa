@@ -1,0 +1,65 @@
+/* ---------- GERAL ---------- */
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: 'Poppins', sans-serif; background:#fff8e1; color:#333; scroll-behavior:smooth; }
+a { text-decoration:none; }
+
+/* ---------- HEADER ---------- */
+header { background: rgba(141,79,36,0.95); color:white; padding:20px 0; position:sticky; top:0; z-index:1000; backdrop-filter: blur(10px); box-shadow:0 4px 10px rgba(0,0,0,0.15);}
+.header-content { max-width:1100px; margin:auto; padding:0 20px; display:flex; justify-content:space-between; align-items:center; }
+header h1 { font-size:2rem; letter-spacing:1px; text-shadow:1px 1px 3px rgba(0,0,0,0.2); }
+
+/* MENU */
+.menu { list-style:none; display:flex; gap:25px; }
+.menu li a { color:white; font-weight:600; transition: color 0.3s, transform 0.3s; }
+.menu li a:hover { color:#ffb74d; transform: scale(1.05); }
+
+/* BOTÃO */
+.btn { background:#ffb74d; border:none; padding:12px 30px; border-radius:30px; font-weight:600; color:#4e342e; cursor:pointer; transition:all 0.3s ease; }
+.btn:hover { background:#ffe0b2; transform:scale(1.1); }
+
+/* ---------- HERO COM PARALLAX ---------- */
+.hero { position:relative; height:80vh; display:flex; align-items:center; justify-content:center; color:white; text-align:center; overflow:hidden; }
+.hero .overlay { position:absolute; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.4);}
+.parallax-layer { position:absolute; top:0; left:0; width:100%; height:100%; background-position:center; background-size:cover; transition: transform 0.3s ease; }
+.layer-back { background:url('https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=1950&q=80') center/cover fixed; z-index:1; transform:translateZ(-1px) scale(1.2);}
+.layer-front { background:url('https://images.unsplash.com/photo-1516637090014-cb1ab78511f5?auto=format&fit=crop&w=1950&q=80') center/cover fixed; z-index:2; opacity:0.5;}
+.hero-text { position:relative; z-index:3; max-width:700px; padding:0 20px; }
+.hero-text h2 { font-size:2.8rem; margin-bottom:15px; text-shadow:1px 1px 6px rgba(0,0,0,0.5);}
+.hero-text p { font-size:1.2rem; text-shadow:1px 1px 4px rgba(0,0,0,0.5); }
+
+/* ---------- INTRO ---------- */
+.intro { text-align:center; padding:80px 20px; max-width:800px; margin:auto; }
+.intro h2 { font-size:2rem; color:#5d4037; margin-bottom:15px; }
+
+/* ---------- CARDS ---------- */
+.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:35px; padding:70px 20px; max-width:1100px; margin:auto; }
+.card { background:white; border-radius:20px; padding:30px 25px; box-shadow:0 8px 25px rgba(0,0,0,0.1); text-align:center; transform:perspective(600px) rotateY(0deg); transition: transform 0.6s ease, box-shadow 0.6s ease, background 0.3s; opacity:0; }
+.card:hover { transform:perspective(600px) rotateY(10deg) scale(1.05); box-shadow:0 15px 35px rgba(0,0,0,0.25); background:#fff3e0; }
+.icon-container { display:inline-block; transition: transform 0.5s; }
+.card:hover .icon-container { transform:rotate(15deg) scale(1.2);}
+.card img { width:85px; margin-bottom:20px; }
+.card h3{ color:#8d4f24; font-size:1.5rem; margin:15px 0; }
+
+/* ---------- FINAL ---------- */
+.final { text-align:center; padding:100px 20px; background:linear-gradient(to right,#fff3e0,#ffe0b2); }
+.final h3 { font-size:2rem; color:#6d4c41; margin-bottom:20px; }
+
+/* ---------- FOOTER ---------- */
+footer { background:#4e342e; color:white; text-align:center; padding:25px; font-size:0.9rem; }
+
+/* ---------- BOTÃO VOLTAR AO TOPO ---------- */
+#btnTop { position:fixed; bottom:30px; right:30px; background:#ffb74d; border:none; padding:12px 18px; border-radius:50%; font-size:1.5rem; color:#4e342e; cursor:pointer; display:none; transition:all 0.3s ease; z-index:1000;}
+#btnTop:hover { background:#ffe0b2; transform:scale(1.2); }
+
+/* ---------- ANIMAÇÕES ---------- */
+.fade-in, .fade-in-up { opacity:0; transform:translateY(40px); transition: all 0.8s ease;}
+.fade-in.show, .fade-in-up.show { opacity:1; transform:translateY(0);}
+.delay-1 { transition-delay:0.2s;} .delay-2 { transition-delay:0.4s;} .delay-3 { transition-delay:0.6s;} .delay-4 { transition-delay:0.8s; }
+
+/* ---------- RESPONSIVO ---------- */
+@media (max-width: 600px) {
+  .cards { grid-template-columns: 1fr; }
+  .header-content { flex-direction: column; gap: 15px; }
+  .hero-text h2 { font-size:2rem; }
+  .hero-text p { font-size:1rem; }
+}

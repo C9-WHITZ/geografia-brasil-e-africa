@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Influência Africana no Brasil</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- HEADER COM MENU -->
+  <header>
+    <div class="container header-content fade-in">
+      <h1>Influência Africana</h1>
+      <nav>
+        <ul class="menu">
+          <li><a href="#hero">Início</a></li>
+          <li><a href="#influencias">Culinária</a></li>
+          <li><a href="#cards-cultura">Cultura</a></li>
+          <li><a href="#cards-linguagem">Linguagem</a></li>
+          <li><a href="#cards-religiao">Religião</a></li>
+          <li><a href="#final">Legado</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO COM PARALLAX -->
+  <section class="hero" id="hero">
+    <div class="overlay"></div>
+    <div class="parallax-layer layer-back"></div>
+    <div class="parallax-layer layer-front"></div>
+    <div class="hero-text fade-in-up">
+      <h2>Herança Africana, Alma Brasileira</h2>
+      <p>A cultura africana é a base de muitas das expressões que formam a identidade do Brasil.</p>
+      <button class="btn" onclick="scrollToSection()">Saiba Mais</button>
+    </div>
+  </section>
+
+  <main>
+    <section class="intro fade-in-up">
+      <h2>A presença africana na formação do Brasil</h2>
+      <p>
+        A influência africana está profundamente enraizada na cultura brasileira.  
+        Ela se manifesta na culinária, na língua, na música, na religião e em diversas expressões artísticas
+        que moldaram a identidade nacional.
+      </p>
+    </section>
+
+    <section class="cards" id="influencias">
+      <div class="card fade-in-up delay-1" id="cards-cultura">
+        <div class="icon-container"><img src="https://cdn-icons-png.flaticon.com/512/8022/8022318.png" alt="Cultura"></div>
+        <h3>Cultura</h3>
+        <p>A música, a dança e as festas populares, como o samba e o maracatu, têm origens africanas que celebram a ancestralidade e a resistência.</p>
+      </div>
+
+      <div class="card fade-in-up delay-2" id="cards-culinaria">
+        <div class="icon-container"><img src="https://cdn-icons-png.flaticon.com/512/888/888063.png" alt="Culinária"></div>
+        <h3>Culinária</h3>
+        <p>Pratos como acarajé, vatapá e caruru mostram a riqueza das tradições africanas, especialmente da região da Bahia.</p>
+      </div>
+
+      <div class="card fade-in-up delay-3" id="cards-linguagem">
+        <div class="icon-container"><img src="https://cdn-icons-png.flaticon.com/512/1769/1769041.png" alt="Linguagem"></div>
+        <h3>Linguagem</h3>
+        <p>Muitas palavras do português brasileiro têm origem africana, como “moleque”, “quitanda” e “cafuné”.</p>
+      </div>
+
+      <div class="card fade-in-up delay-4" id="cards-religiao">
+        <div class="icon-container"><img src="https://cdn-icons-png.flaticon.com/512/4392/4392750.png" alt="Religião"></div>
+        <h3>Religião</h3>
+        <p>Religiões afro-brasileiras, como o Candomblé e a Umbanda, mantêm viva a espiritualidade africana e influenciam festas e rituais em todo o país.</p>
+      </div>
+    </section>
+
+    <section class="final fade-in-up" id="final">
+      <h3>Um legado que vive em nós</h3>
+      <p>A cultura brasileira não existiria sem as contribuições africanas. Reconhecer essa herança é valorizar a diversidade e a história do nosso povo.</p>
+    </section>
+  </main>
+
+  <!-- BOTÃO VOLTAR AO TOPO -->
+  <button id="btnTop" onclick="backToTop()">⬆</button>
+
+  <footer class="fade-in">
+    <p>© 2025 - Projeto de Geografia | Feito com orgulho da herança africana 🌍</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
